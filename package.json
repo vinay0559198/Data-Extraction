@@ -1,0 +1,41 @@
+{
+  "name": "sheetport",
+  "version": "1.0.0",
+  "description": "Local PDF extraction, source review and Excel export with n8n, Ollama and Tesseract.",
+  "scripts": {
+    "test": "node smoke.mjs",
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "build": "tsc --noEmit && vite build",
+    "browser": "node browser.mjs",
+    "demo": "node demo.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@supabase/supabase-js": "^2.121.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "lucide-react": "^1.96.0",
+    "multer": "^2.5.0",
+    "pdfjs-dist": "^6.5.438",
+    "radix-ui": "^1.10.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3"
+  },
+  "private": true
+}

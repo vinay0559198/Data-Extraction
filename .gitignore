@@ -1,0 +1,15 @@
+node_modules/
+dist/
+private/
+.env
+.env.*
+!.env.example
+local-ollama.json
+*.pdf
+*.xlsx
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.zip
+.DS_Store
